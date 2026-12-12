@@ -139,16 +139,16 @@ export const otherProjects = [
   { name: 'Color Slicer', summary: '2D arcade game running at a steady 60 FPS', meta: 'C++17, SFML, 2025', href: '' },
 ]
 
-export const coreStack = ['React', 'React Native', 'Node.js', 'TypeScript', 'Python']
+export const coreStack = ['React', 'React Native', 'Node.js', 'MongoDB', 'Python']
 
 // tone: 'gray' | 'green' | 'copper' (icon background colour)
 export const skillGroups = [
-  { title: 'Languages', icon: 'code', tone: 'gray', items: ['TypeScript', 'JavaScript', 'Python', 'Java', 'C++', 'SQL'] },
-  { title: 'Frontend and mobile', icon: 'devices', tone: 'green', items: ['React', 'Next.js', 'React Native (Expo)', 'HTML', 'CSS'] },
+  { title: 'Languages', icon: 'code', tone: 'gray', items: ['JavaScript', 'Python', 'Java', 'C++', 'SQL'] },
+  { title: 'Frontend and mobile', icon: 'devices', tone: 'green', items: ['React', 'React Native (Expo)', 'Tailwind CSS', 'HTML', 'CSS'] },
   { title: 'Backend', icon: 'server', tone: 'copper', items: ['Node.js', 'Express', 'FastAPI', 'REST APIs', 'Socket.IO', 'JWT'] },
-  { title: 'Databases', icon: 'database', tone: 'green', items: ['PostgreSQL + PostGIS', 'MySQL', 'MongoDB', 'Firebase'] },
+  { title: 'Databases', icon: 'database', tone: 'green', items: ['PostgreSQL + PostGIS', 'MySQL', 'MongoDB'] },
   { title: 'AI and security', icon: 'shield', tone: 'copper', items: ['XGBoost', 'LLM APIs', 'NLTK', 'Dialogflow', 'AES-256', 'Zero-trust design'] },
-  { title: 'Tools and hardware', icon: 'chip', tone: 'gray', items: ['Git and GitHub', 'Docker', 'ESP32-S3', 'BLE', 'I2C', 'PCB design'] },
+  { title: 'Tools and hardware', icon: 'chip', tone: 'gray', items: ['Git and GitHub', 'Vercel', 'Figma', 'Thunder Client', 'ESP32-S3', 'BLE', 'I2C', 'PCB design'] },
 ]
 
 export const education = [
@@ -178,4 +178,4 @@ export const certificates = [
 
 export const contactText = "I'm looking for a software engineering internship. Email is the fastest way to reach me."
 
-export const footerNote = 'Built with React and Tailwind. Datasheet revision December 2026.'
+export const footerNote = 'Built with React and Tailwind. Datasheet revision December 2026.'
