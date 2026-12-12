@@ -56,36 +56,43 @@ export const filters = [
   { key: 'iot', label: 'IoT and hardware' },
 ]
 
-// frame: 'browser' or 'phone'. wide: true = big card (2 per row)
+// One object per featured project (8.1)
+// frame: 'browser' or 'phone'  -> which screenshot frame the card shows
+// wide: true                   -> big card (2 per row on laptops)
+// tags                         -> which filter buttons show this card (keys from "filters" above)
+// code / demo / caseStudy      -> links; leave '' and that button is hidden
+// image                        -> screenshot file (added in 8.4); '' shows a placeholder
 export const projects = [
   {
     id: 'codecatch',
     title: 'CodeCatch',
     badge: 'Newest',
-    meta: 'TODO year',
-    summary: 'TODO: one line on what CodeCatch does and who it is for',
+    meta: '2026',
+    summary: 'Finds copied code in student assignments, even when variables are renamed, and shows each match side by side.',
     points: [],
-    tech: ['TODO'],
-    tags: ['new'],
+    tech: ['React', 'Node.js', 'Express', 'MongoDB'],
+    tags: ['new', 'app'],
     frame: 'browser',
     wide: true,
     image: '',
-    code: '',
+    code: 'https://github.com/shangeeth2k22/codecatch',
+    demo: 'https://codecatch-app.vercel.app/',
     caseStudy: '',
   },
   {
     id: 'studymate',
     title: 'StudyMate',
     badge: 'Newest',
-    meta: 'TODO year',
-    summary: 'TODO: one line on what StudyMate does and who it is for',
+    meta: '2026',
+    summary: 'Students upload their PDF notes and get an AI summary, a quiz and flashcards. Built in two weeks.',
     points: [],
-    tech: ['TODO'],
-    tags: ['new'],
+    tech: ['React', 'Node.js', 'Express', 'MongoDB', 'Gemini API'],
+    tags: ['new', 'app', 'ai'],
     frame: 'browser',
     wide: true,
     image: '',
-    code: '',
+    code: 'https://github.com/shangeeth2k22/studymate',
+    demo: 'https://studymate-beryl.vercel.app/',
     caseStudy: '',
   },
   {
@@ -100,6 +107,7 @@ export const projects = [
     frame: 'phone',
     image: '',
     code: '',
+    demo: '',
     caseStudy: '',
   },
   {
@@ -114,6 +122,7 @@ export const projects = [
     frame: 'browser',
     image: '',
     code: '',
+    demo: '',
     caseStudy: '',
   },
   {
@@ -128,10 +137,12 @@ export const projects = [
     frame: 'phone',
     image: '',
     code: '',
+    demo: '',
     caseStudy: '',
   },
 ]
 
+// href: GitHub link; leave '' and the row is plain text (not a link)
 export const otherProjects = [
   { name: 'ColomboTransitBot', summary: 'Bus times for every stop, Makumbura to Pettah, in English, Sinhala and Tamil', meta: 'Dialogflow, 2026', href: '' },
   { name: 'FloodGuard', summary: 'Live flood-risk score from weather data, with severe-level alerts', meta: 'React Native, Express, 2026', href: '' },
@@ -178,4 +189,4 @@ export const certificates = [
 
 export const contactText = "I'm looking for a software engineering internship. Email is the fastest way to reach me."
 
-export const footerNote = 'Built with React and Tailwind. Datasheet revision December 2026.'
+export const footerNote = 'Built with React and Tailwind. Datasheet revision December 2026.'
