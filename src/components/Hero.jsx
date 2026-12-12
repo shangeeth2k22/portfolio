@@ -1,6 +1,6 @@
 import { profile, stats } from "../data/data";
+import HeroActions from "./HeroActions";
 import HeroGlows from "./HeroGlows";
-// import HeroActions from "./HeroActions";   // 6.2
 // import HeroChip from "./HeroChip";         // 6.3
 
 export default function Hero(){
@@ -35,7 +35,7 @@ export default function Hero(){
                         ))}
                     </div>
 
-                    {/* <HeroActions /> */}  {/* 6.2 */}
+                    <HeroActions />
                 </div>
 
                 {/* Right: chip panel */}
