@@ -9,7 +9,7 @@ function Frame({ project }) {
             <div className="flex aspect-[16/10] w-full items-center justify-center overflow-hidden bg-linear-to-b from-[#EEF3F0] to-[#DFE8E3]">
                 <div className="aspect-[9/19] h-[86%] rounded-[22px] bg-ink p-1.5 shadow-[0_12px_30px_rgba(24,32,29,0.22)]">
                     {image ? (
-                        <img src={image} alt={`${title} screenshot`} className="size-full rounded-2xl object-cover object-top" />
+                        <img src={image} alt={`${title} screenshot`} loading="lazy" decoding="async" className="size-full rounded-2xl object-cover object-top" />
                     ) : (
                         <div className="flex size-full items-center justify-center rounded-2xl bg-[#F6F8F7] p-2 text-center text-xs text-muted">
                             App screenshot
@@ -21,9 +21,12 @@ function Frame({ project }) {
     }
 
     // frame === "browser"
+    // With a screenshot: the window is as tall as the image needs (full width shows, nothing cut on the sides);
+    // a very tall image is cut at the bottom, as if the page continues below the card.
+    // Without one: a fixed-height window with placeholder text.
     return (
         <div className="flex aspect-[16/10] w-full items-end justify-center overflow-hidden bg-linear-to-b from-[#EEF3F0] to-[#DFE8E3]">
-            <div className="flex h-[82%] w-[84%] flex-col overflow-hidden rounded-t-[10px] bg-white shadow-[0_-4px_24px_rgba(24,32,29,0.10)]">
+            <div className={`flex w-[84%] flex-col overflow-hidden rounded-t-[10px] bg-white shadow-[0_-4px_24px_rgba(24,32,29,0.10)] ${image ? "max-h-[88%]" : "h-[82%]"}`}>
                 {/* Browser top bar with 3 dots */}
                 <div className="flex h-[22px] flex-none items-center gap-[5px] border-b border-[#E8EDEA] px-2.5">
                     <span className="size-[7px] rounded-full bg-[#D3DBD7]"></span>
@@ -31,7 +34,7 @@ function Frame({ project }) {
                     <span className="size-[7px] rounded-full bg-[#D3DBD7]"></span>
                 </div>
                 {image ? (
-                    <img src={image} alt={`${title} screenshot`} className="min-h-0 w-full flex-1 object-cover object-top" />
+                    <img src={image} alt={`${title} screenshot`} loading="lazy" decoding="async" className="block h-auto w-full" />
                 ) : (
                     <div className="flex flex-1 items-center justify-center bg-[#F6F8F7] px-3 text-center text-[13px] text-muted">
                         {title} screenshot
