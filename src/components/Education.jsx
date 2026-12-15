@@ -84,7 +84,11 @@ export default function Education(){
                                     </span>
                                     {/* phones: issuer pill under the name; 640px+: pill on the right */}
                                     <div className="flex min-w-0 flex-1 flex-col items-start gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
-                                        <span className="font-semibold leading-snug transition-colors group-hover:text-solder">{c.name}</span>
+                                        <span className="font-semibold leading-snug transition-colors group-hover:text-solder">
+                                            {c.name}
+                                            {/* read out by screen readers only */}
+                                            {c.link && <span className="sr-only"> (verify certificate, opens in a new tab)</span>}
+                                        </span>
                                         <span className="shrink-0 rounded-full bg-board px-2.5 py-[3px] text-[13px] font-semibold text-muted">{c.issuer}</span>
                                     </div>
                                     {/* small arrow = "opens the certificate"; rows without a link get an empty space, so the pills line up */}
@@ -99,7 +103,6 @@ export default function Education(){
                                 <li key={c.name}>
                                     {c.link ? (
                                         <a href={c.link} target="_blank" rel="noreferrer"
-                                            aria-label={`${c.name}, ${c.issuer}: verify certificate (opens in a new tab)`}
                                             className={`group ${rowClass} transition-colors hover:border-[#9FC9B6] hover:bg-[#F6FAF8]`}>
                                             {row}
                                         </a>
