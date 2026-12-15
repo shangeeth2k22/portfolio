@@ -8,7 +8,7 @@ export default function Hero(){
         <section id="top" className="relative">
             <HeroGlows />
 
-            <div className="mx-auto flex max-w-[1200px] flex-col gap-14 px-4 pb-16 pt-12 sm:px-6 lg:px-10 lg:pb-[88px] lg:pt-[72px] xl:flex-row xl:items-center">
+            <div className="mx-auto flex max-w-[1200px] flex-col gap-14 px-4 pb-6 pt-12 sm:px-6 sm:pb-16 lg:px-10 lg:pb-[88px] lg:pt-[72px] xl:flex-row xl:items-center">
 
                 {/* Left: text */}
                 <div className="min-w-0 xl:flex-1">
