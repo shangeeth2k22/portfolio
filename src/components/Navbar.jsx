@@ -8,8 +8,12 @@ export default function Navbar(){
     const active = useActiveSection(sectionIds);
 
     return(
-        <header className="sticky top-0 z-30 bg-linear-to-b from-board from-40% to-transparent">
-            <div className="mx-auto max-w-[1200px] px-4 pt-4 sm:px-6 lg:px-10">
+        <header className="sticky top-0 z-30">
+            {/* Soft veil: content blurs and fades out as it slides up under the bar */}
+            <div aria-hidden="true"
+                className="pointer-events-none absolute inset-x-0 top-0 h-[120px] bg-linear-to-b from-board/90 via-board/70 to-board/0 backdrop-blur-[10px] [mask-image:linear-gradient(to_bottom,#000_55%,transparent)] [-webkit-mask-image:linear-gradient(to_bottom,#000_55%,transparent)]" />
+
+            <div className="relative mx-auto max-w-[1200px] px-4 pt-4 sm:px-6 lg:px-10">
                 <div className="glass flex items-center justify-between gap-4 rounded-2xl bg-white/62 py-2.5 pl-3.5 pr-2.5">
 
                     {/* Left: BS badge + name */}
