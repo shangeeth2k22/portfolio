@@ -1,16 +1,27 @@
-# React + Vite
+# Baskaran Shangeeth – Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Live:** https://shangeeth-delta.vercel.app
 
-Currently, two official plugins are available:
+My personal portfolio: projects, skills, education and contact, with a CV download.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Built with
+- React 19 + Vite
+- Tailwind CSS v4
+- Deployed on Vercel (auto-deploys on every push to `main`)
 
-## React Compiler
+## Features
+- Hero "IC chip" with my photo – every pin is a link
+- Project cards with filters, screenshots, live demo and code links
+- Mobile-first layout, tested on phones (320px and up)
+- Lighthouse: Performance 97, Accessibility 100, Best Practices 100, SEO 100
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run locally
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Contact
+- Email: baskaranshangeeth@gmail.com
+- LinkedIn: https://linkedin.com/in/baskaranshangeeth16
+- GitHub: https://github.com/shangeeth2k22
