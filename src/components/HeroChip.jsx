@@ -1,4 +1,5 @@
 import { pins, profile } from "../data/data";
+import photo from "../assets/profile.webp";
 
 // One pin: label, number, solder pad and copper lead.
 // Left pins are drawn in reverse so the lead always touches the chip.
@@ -28,14 +29,22 @@ export default function HeroChip(){
                     {pins.left.map((pin) => <Pin key={pin.n} pin={pin} side="left" />)}
                 </div>
 
-                {/* The chip */}
-                <div className="relative flex h-[236px] w-[176px] flex-col items-center justify-center gap-1.5 rounded-[10px] bg-linear-160 from-[#26302C] to-[#121815] text-white shadow-[0_14px_30px_rgba(18,24,21,0.35),inset_0_1px_0_rgba(255,255,255,0.08)]">
-                    <span aria-hidden="true" className="absolute -top-px left-1/2 h-[15px] w-[30px] -translate-x-1/2 rounded-b-[15px] bg-[#DCE6E0]" />
-                    <span aria-hidden="true" className="absolute left-3.5 top-3.5 size-2 rounded-full bg-[#56625D]" />
-                    <span className="font-mono text-2xl font-semibold tracking-[0.04em]">{profile.chipCode}</span>
-                    <span className="text-center text-[13px] leading-[1.35] text-[#C9D2CD]">
+                {/* The chip: your photo fills the whole chip, a short line of text on a dark fade at the bottom */}
+                <div className="relative h-[236px] w-[176px] overflow-hidden rounded-[10px] bg-[#121815] text-white shadow-[0_14px_30px_rgba(18,24,21,0.35)]">
+                    <img
+                        src={photo}
+                        alt={`Photo of ${profile.name}`}
+                        width="176"
+                        height="236"
+                        className="absolute inset-0 size-full object-cover"
+                    />
+                    {/* dark fade so the white text stays readable */}
+                    <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-[42%] bg-[linear-gradient(to_top,#121815_12%,rgb(18_24_21/0.8)_30%,rgb(18_24_21/0.45)_55%,rgb(18_24_21/0.15)_78%,transparent)]" />
+                    {/* chip notch (on top of the photo) */}
+                    <span aria-hidden="true" className="absolute -top-px left-1/2 h-[15px] w-[30px] -translate-x-1/2 rounded-b-[15px] bg-[#DCE6E0] shadow-[inset_0_-1px_2px_rgba(18,24,21,0.25)]" />
+                    <p className="absolute inset-x-0 bottom-3.5 text-center text-[13px] font-medium leading-[1.35] text-[#E3E9E6]">
                         Software engineer<br />{profile.location}
-                    </span>
+                    </p>
                 </div>
 
                 <div className="flex flex-col gap-2">
