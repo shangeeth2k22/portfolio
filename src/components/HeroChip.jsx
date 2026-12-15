@@ -51,7 +51,7 @@ export default function HeroChip(){
                     {pins.right.map((pin) => <Pin key={pin.n} pin={pin} side="right" />)}
                 </div>
             </div>
-            <figcaption className="mt-[18px] text-sm text-muted">Figure 1. Pin configuration. Every pin is a link.</figcaption>
+            <figcaption className="mt-[18px] text-sm text-muted">Pin configuration. Every pin is a link.</figcaption>
         </figure>
     )
 }
