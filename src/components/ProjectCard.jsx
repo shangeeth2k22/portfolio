@@ -46,8 +46,10 @@ function Frame({ project }) {
 }
 
 // A button only shows when its link in data.js is not ''
+// Glass button: see-through white with a soft green tint, light top edge and a soft shadow
+// (same feel as the hero's glass buttons, tuned to show up on a white card)
 const buttonClass =
-    "inline-flex min-h-11 items-center rounded-[10px] px-4 text-[15px] font-semibold text-ink";
+    "inline-flex min-h-11 items-center rounded-[10px] border border-white/80 bg-linear-to-b from-white/70 to-[#E3EEE8]/70 px-4 text-[15px] font-semibold text-ink shadow-[inset_0_1px_0_rgba(255,255,255,0.9),0_0_0_1px_rgba(24,32,29,0.10),0_6px_16px_rgba(24,32,29,0.08)] backdrop-blur-[12px] backdrop-saturate-150 transition-[background-color,box-shadow,color] hover:from-white/90 hover:to-[#D3E7DC]/80 hover:text-solder hover:shadow-[inset_0_1px_0_rgba(255,255,255,0.9),0_0_0_1px_rgba(11,107,76,0.25),0_8px_20px_rgba(11,107,76,0.14)]";
 
 export default function ProjectCard({ project }) {
     const { title, badge, label, meta, summary, points = [], tech, code, demo, caseStudy } = project;
@@ -92,12 +94,12 @@ export default function ProjectCard({ project }) {
             {hasButtons && (
                 <div className="mx-6 mt-5 flex flex-wrap gap-2.5">
                     {demo && (
-                        <a href={demo} target="_blank" rel="noreferrer" aria-label={`Live demo of ${title}`} className={`${buttonClass} border border-rule`}>
+                        <a href={demo} target="_blank" rel="noreferrer" aria-label={`Live demo of ${title}`} className={buttonClass}>
                             Live demo
                         </a>
                     )}
                     {code && (
-                        <a href={code} target="_blank" rel="noreferrer" aria-label={`View code of ${title}`} className={`${buttonClass} border border-rule`}>
+                        <a href={code} target="_blank" rel="noreferrer" aria-label={`View code of ${title}`} className={buttonClass}>
                             View code
                         </a>
                     )}

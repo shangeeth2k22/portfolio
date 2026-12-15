@@ -99,7 +99,7 @@ export const projects = [
     tags: ['sec', 'app'],
     frame: 'phone',
     image: '/images/projects/zero-trust-vault.png',
-    code: '',
+    code: 'https://github.com/shangeeth2k22/zero-trust-vault',
     demo: '',
     caseStudy: '',
   },
@@ -114,7 +114,7 @@ export const projects = [
     tags: ['ai', 'app'],
     frame: 'browser',
     image: '/images/projects/dews.png',
-    code: '',
+    code: 'https://github.com/shangeeth2k22/dews-dengue-early-warning',
     demo: '',
     caseStudy: '',
   },
@@ -129,7 +129,7 @@ export const projects = [
     tags: ['iot', 'app'],
     frame: 'phone',
     image: '/images/projects/iot-wearable.jpeg',
-    code: '',
+    code: 'https://github.com/Kajanthaa1/SafetyWorkersApp',
     demo: '',
     caseStudy: '',
   },
@@ -138,9 +138,9 @@ export const projects = [
 // href: GitHub link; leave '' and the row is plain text (not a link)
 export const otherProjects = [
   { name: 'ColomboTransitBot', summary: 'Bus times for every stop, Makumbura to Pettah, in English, Sinhala and Tamil', meta: 'Dialogflow, 2026', href: '' },
-  { name: 'FloodGuard', summary: 'Live flood-risk score from weather data, with severe-level alerts', meta: 'React Native, Express, 2026', href: '' },
-  { name: 'Supermarket Assistant', summary: 'NLP chatbot that finds products on shelves; accuracy up from 84% to 96%', meta: 'Python, NLTK, 2026', href: '' },
-  { name: 'Color Slicer', summary: '2D arcade game running at a steady 60 FPS', meta: 'C++17, SFML, 2025', href: '' },
+  { name: 'Flood Risk Visualizer', summary: 'Live flood-risk score from weather data, with severe-level alerts', meta: 'React Native, Express, team of 4, 2026', href: 'https://github.com/shanoor90/Flood-Risk-Visualizer' },
+  { name: 'Supermarket Assistant', summary: 'NLP chatbot that finds products on shelves; accuracy up from 84% to 96%', meta: 'Python, NLTK, 2026', href: 'https://github.com/shangeeth2k22/Supermarket_Chatbot' },
+  { name: 'Color Slicer', summary: '2D arcade game running at a steady 60 FPS', meta: 'C++17, SFML, 2025', href: 'https://github.com/shangeeth2k22/Color-slicer' },
 ]
 
 export const coreStack = ['React', 'React Native', 'Node.js', 'MongoDB', 'Python']
@@ -179,13 +179,15 @@ export const education = [
 
 export const activities = 'Outside class: university cricket team player, former school prefect.'
 
+// link: the certificate's "verify" page; leave '' and the row is plain text (not a link)
 export const certificates = [
-  { name: 'Foundations of Cybersecurity', issuer: 'Google', tone: 'copper' },
-  { name: 'Play It Safe: Manage Security Risks', issuer: 'Google', tone: 'copper' },
-  { name: 'Agent Control and Management', issuer: 'WSO2', tone: 'green' },
-  { name: 'AI Fluency and Claude 101', issuer: 'Anthropic', tone: 'green' },
-  { name: 'Introduction to AI', issuer: 'Google', tone: 'green' },
-  { name: 'Prompt Engineering Basics', issuer: 'IBM', tone: 'green' },
+  { name: 'Foundations of Cybersecurity', issuer: 'Google', tone: 'copper', link: 'https://www.coursera.org/account/accomplishments/verify/EP15NAGD172F' },
+  { name: 'Play It Safe: Manage Security Risks', issuer: 'Google', tone: 'copper', link: 'https://www.coursera.org/account/accomplishments/verify/3EAH9H0PKEOE' },
+  { name: 'Agent Control and Management: Foundations', issuer: 'WSO2', tone: 'green', link: '' },
+  { name: 'AI Fluency: Framework and Foundations', issuer: 'Anthropic', tone: 'green', link: 'https://academy.claude.com/verify/fa79c0a6e5fa045b970726c171685b38' },
+  { name: 'Claude 101', issuer: 'Anthropic', tone: 'green', link: 'https://academy.claude.com/verify/69b352967c9b2c3e657e8b0e5397afb0' },
+  { name: 'Introduction to AI', issuer: 'Google', tone: 'green', link: 'https://www.coursera.org/account/accomplishments/verify/NJLU0S9RZSP6' },
+  { name: 'Generative AI: Prompt Engineering Basics', issuer: 'IBM', tone: 'green', link: 'https://www.coursera.org/account/accomplishments/verify/OBALEQQVH8NZ' },
 ]
 
 export const contactText = "I'm looking for a software engineering internship. Email is the fastest way to reach me."

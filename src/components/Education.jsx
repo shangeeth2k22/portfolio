@@ -4,6 +4,7 @@ import graduation from "../assets/icons/graduation.svg";
 import certificate from "../assets/icons/certificate.svg";
 import tickGreen from "../assets/icons/tick-green.svg";
 import tickCopper from "../assets/icons/tick-copper.svg";
+import external from "../assets/icons/external.svg";
 
 // Tick icon files and their box colours, picked by "tone" in data.js
 const ticks = {
@@ -75,18 +76,39 @@ export default function Education(){
                     </div>
 
                     <ul className="mt-5 flex flex-col gap-2.5">
-                        {certificates.map((c) => (
-                            <li key={c.name} className="flex items-center gap-3 rounded-xl border border-[#E1E7E3] bg-white px-3.5 py-2.5">
-                                <span className={`flex size-[30px] shrink-0 items-center justify-center rounded-[9px] ${ticks[c.tone].box}`}>
-                                    <img src={ticks[c.tone].icon} alt="" width="16" height="16" />
-                                </span>
-                                {/* phones: issuer pill under the name; 640px+: pill on the right */}
-                                <div className="flex min-w-0 flex-1 flex-col items-start gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
-                                    <span className="font-semibold leading-snug">{c.name}</span>
-                                    <span className="shrink-0 rounded-full bg-board px-2.5 py-[3px] text-[13px] font-semibold text-muted">{c.issuer}</span>
-                                </div>
-                            </li>
-                        ))}
+                        {certificates.map((c) => {
+                            const row = (
+                                <>
+                                    <span className={`flex size-[30px] shrink-0 items-center justify-center rounded-[9px] ${ticks[c.tone].box}`}>
+                                        <img src={ticks[c.tone].icon} alt="" width="16" height="16" />
+                                    </span>
+                                    {/* phones: issuer pill under the name; 640px+: pill on the right */}
+                                    <div className="flex min-w-0 flex-1 flex-col items-start gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
+                                        <span className="font-semibold leading-snug transition-colors group-hover:text-solder">{c.name}</span>
+                                        <span className="shrink-0 rounded-full bg-board px-2.5 py-[3px] text-[13px] font-semibold text-muted">{c.issuer}</span>
+                                    </div>
+                                    {/* small arrow = "opens the certificate"; rows without a link get an empty space, so the pills line up */}
+                                    {c.link
+                                        ? <img src={external} alt="" width="16" height="16" className="shrink-0 opacity-60 transition-opacity group-hover:opacity-100" />
+                                        : <span aria-hidden="true" className="w-4 shrink-0" />}
+                                </>
+                            );
+                            const rowClass = "flex items-center gap-3 rounded-xl border border-[#E1E7E3] bg-white px-3.5 py-2.5";
+
+                            return (
+                                <li key={c.name}>
+                                    {c.link ? (
+                                        <a href={c.link} target="_blank" rel="noreferrer"
+                                            aria-label={`${c.name}, ${c.issuer}: verify certificate (opens in a new tab)`}
+                                            className={`group ${rowClass} transition-colors hover:border-[#9FC9B6] hover:bg-[#F6FAF8]`}>
+                                            {row}
+                                        </a>
+                                    ) : (
+                                        <div className={rowClass}>{row}</div>
+                                    )}
+                                </li>
+                            );
+                        })}
                     </ul>
                 </div>
 
