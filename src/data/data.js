@@ -3,7 +3,6 @@ export const profile = {
   firstName: 'Baskaran',
   lastName: 'Shangeeth',
   initials: 'BS',
-  chipCode: 'BS-2028',
   role: 'Software engineer building full-stack web and mobile apps, with work in AI, security and IoT.',
   status: 'Open to software engineering internships',
   location: 'Sri Lanka',
@@ -23,12 +22,6 @@ export const navLinks = [
   { label: 'Skills', href: '#skills' },
   { label: 'Education', href: '#education' },
   { label: 'Contact', href: '#contact' },
-]
-
-export const stats = [
-  { value: '3.61', label: 'GPA out of 4.00' },
-  { value: '10', label: 'projects built' },
-  { value: '5', label: 'skill areas' },
 ]
 
 // Hero chip: 8 pins, every pin is a link
@@ -160,6 +153,14 @@ export const skillGroups = [
   { title: 'Databases', icon: 'database', tone: 'green', items: ['PostgreSQL + PostGIS', 'MySQL', 'MongoDB'] },
   { title: 'AI and security', icon: 'shield', tone: 'copper', items: ['XGBoost', 'LLM APIs', 'NLTK', 'Dialogflow', 'AES-256', 'Zero-trust design'] },
   { title: 'Tools and hardware', icon: 'chip', tone: 'gray', items: ['Git and GitHub', 'Vercel', 'Figma', 'Thunder Client', 'ESP32-S3', 'BLE', 'I2C', 'PCB design'] },
+]
+
+// Hero stats card. Projects and skill areas are COUNTED from the lists above,
+// so the numbers stay right when you add a project or a skill card.
+export const stats = [
+  { value: '3.61', label: 'GPA out of 4.00' },
+  { value: String(projects.length + otherProjects.length), label: 'projects built' },
+  { value: String(skillGroups.length), label: 'skill areas' },
 ]
 
 export const education = [
